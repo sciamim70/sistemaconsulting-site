@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contatti | Sistema Consulting</title>
+  <meta name="description" content="Contatti Sistema Consulting S.r.l. – consulenza integrata per imprese." />
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.04);
+      --border: rgba(255,255,255,.12);
+      --text:#e9eefc;
+      --muted: rgba(233,238,252,.70);
+      --accent:#5eead4;
+      --shadow: 0 20px 40px rgba(0,0,0,.45);
+      --radius:18px;
+      --max:1100px;
+      --font: system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 20% 10%, rgba(94,234,212,.18), transparent 60%),
+        radial-gradient(700px 500px at 85% 30%, rgba(59,130,246,.18), transparent 60%),
+        var(--bg);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px 18px;}
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(10px);
+      background: linear-gradient(to bottom, rgba(11,16,32,.78), rgba(11,16,32,.40));
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+    }
+    .brand{display:flex; align-items:center; gap:10px; text-decoration:none}
+    .logo{
+      width:34px; height:34px; border-radius:10px;
+      background: radial-gradient(circle at 30% 30%, var(--accent), rgba(94,234,212,.20));
+      border:1px solid rgba(255,255,255,.14);
+      box-shadow: 0 10px 30px rgba(94,234,212,.18);
+      flex:0 0 auto;
+    }
+    .btxt{display:flex; flex-direction:column}
+    .btxt strong{font-size:14px; letter-spacing:.3px}
+    .btxt span{font-size:12px; color:var(--muted)}
+    nav a{
+      text-decoration:none;
+      font-size:14px;
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:10px;
+      border:1px solid transparent;
+    }
+    nav a:hover{color:var(--text); border-color:rgba(255,255,255,.10); background:rgba(255,255,255,.04)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:10px 14px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(94,234,212,.14);
+      color:var(--text);
+      text-decoration:none;
+      box-shadow: 0 16px 40px rgba(94,234,212,.10);
+      font-weight:700;
+      font-size:14px;
+    }
+    .btn.ghost{
+      background: rgba(255,255,255,.04);
+      box-shadow:none;
+      font-weight:600;
+      color:var(--text);
+    }
+    main{padding:34px 0 18px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      align-items:start;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      header .wrap{padding:16px 14px}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    h1{margin:0 0 10px; font-size:42px; line-height:1.05}
+    .lead{color:var(--muted); margin:0 0 16px}
+    .k{
+      display:grid; gap:10px;
+      padding:14px;
+      border-radius:14px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+    }
+    .row{display:flex; gap:10px; flex-wrap:wrap}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:13px;
+    }
+    .lbl{color:var(--muted); font-size:13px}
+    .val{font-weight:700}
+    .divider{
+      height:1px;
+      background: linear-gradient(to right, transparent, rgba(94,234,212,.55), transparent);
+      margin:14px 0;
+    }
+    footer{
+      margin-top:26px;
+      border-top:1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.18);
+    }
+    footer .small{color:var(--muted); font-size:13px; line-height:1.5}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="logo"></div>
+      <div class="btxt">
+        <strong>SISTEMA CONSULTING</strong>
+        <span>Consulenza integrata per imprese</span>
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contatti.html" style="color:var(--text); background:rgba(255,255,255,.04); border-color:rgba(255,255,255,.10);">Contatti</a>
+    </nav>
+
+    <a class="btn" href="mailto:sistemaconsultingsrl@gmail.com?subject=Richiesta%20consulenza%20-%20Sistema%20Consulting">
+      Richiedi consulenza
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+
+      <section>
+        <h1>Contatti</h1>
+        <p class="lead">
+          Per informazioni, consulenze o richieste specifiche puoi contattarci ai recapiti sottostanti.
+        </p>
+
+        <div class="card">
+          <div class="row">
+            <span class="tag">📍 Bari</span>
+            <span class="tag">🧾 SOA • ISO • 81/08</span>
+            <span class="tag">🤝 Interlocutore unico</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="k">
+            <div>
+              <div class="lbl">Ragione sociale</div>
+              <div class="val">Sistema Consulting S.r.l.</div>
+            </div>
+
+            <div>
+              <div class="lbl">Referente</div>
+              <div class="val">Dott. Roberto Bove</div>
+            </div>
+
+            <div>
+              <div class="lbl">Sede</div>
+              <div class="val">Via Nicola Tridente n. 22 – 70125 Bari (BA)</div>
+            </div>
+
+            <div class="row">
+              <div style="min-width:220px">
+                <div class="lbl">P. IVA</div>
+                <div class="val">06481780721</div>
+              </div>
+              <div style="min-width:220px">
+                <div class="lbl">Codice Univoco</div>
+                <div class="val">M5UXCR1</div>
+              </div>
+            </div>
+
+            <div class="row" style="margin-top:6px">
+              <a class="btn" href="mailto:sistemaconsultingsrl@gmail.com?subject=Richiesta%20informazioni%20-%20Sistema%20Consulting">
+                ✉️ Email
+              </a>
+              <a class="btn ghost" href="mailto:sistemaconsulting.srl@pec.it?subject=PEC%20-%20Sistema%20Consulting">
+                🛡️ PEC
+              </a>
+            </div>
+
+            <div class="row" style="margin-top:8px">
+              <div>
+                <div class="lbl">Email</div>
+                <div class="val"><a href="mailto:sistemaconsultingsrl@gmail.com">sistemaconsultingsrl@gmail.com</a></div>
+              </div>
+              <div>
+                <div class="lbl">PEC</div>
+                <div class="val"><a href="mailto:sistemaconsulting.srl@pec.it">sistemaconsulting.srl@pec.it</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h3 style="margin:0 0 10px">Dove siamo</h3>
+        <p class="lead" style="margin:0 0 12px">
+          Se vuoi, qui possiamo inserire anche una mappa Google.
+        </p>
+
+        <!-- BLOCCO MAPPA (opzionale)
+        Incolla qui l'iframe di Google Maps quando vuoi.
+        -->
+        <div style="
+          height:240px;border-radius:14px;overflow:hidden;
+          border:1px solid rgba(255,255,255,.12);
+          background: rgba(255,255,255,.04);
+          display:flex;align-items:center;justify-content:center;
+          color:var(--muted);">
+          (Mappa Google – opzionale)
+        </div>
+
+        <div class="divider"></div>
+
+        <h3 style="margin:0 0 10px">Orari</h3>
+        <p class="lead" style="margin:0">
+          (Opzionale) Inseriamo giorni e orari di reperibilità.
+        </p>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap small">
+    <strong>Sistema Consulting S.r.l.</strong> — Dott. Roberto Bove<br/>
+    Via Nicola Tridente n. 22 — 70125 Bari (BA) — P. IVA 06481780721 — Codice Univoco M5UXCR1<br/>
+    Email: <a href="mailto:sistemaconsultingsrl@gmail.com">sistemaconsultingsrl@gmail.com</a>
+    — PEC: <a href="mailto:sistemaconsulting.srl@pec.it">sistemaconsulting.srl@pec.it</a>
+  </div>
+</footer>
+
+</body>
+</html>
